@@ -1,0 +1,11 @@
+customer_id,customer_name,email,city,state,signup_date,status
+101,Aarav Sharma,aarav.sharma@example.com,Hyderabad,Telangana,2025-01-12,ACTIVE
+102,Priya Reddy,priya.reddy@example.com,Bengaluru,Karnataka,2025-01-15,ACTIVE
+103,Rahul Verma,rahul.verma@example.com,Pune,Maharashtra,2025-02-02,ACTIVE
+104,Sneha Iyer,sneha.iyer@example.com,Chennai,Tamil Nadu,2025-02-18,INACTIVE
+105,Kiran Kumar,kiran.kumar@example.com,Hyderabad,Telangana,2025-03-05,ACTIVE
+106,Meera Nair,meera.nair@example.com,Kochi,Kerala,2025-03-21,ACTIVE
+107,Vikram Singh,vikram.singh@example.com,Jaipur,Rajasthan,2025-04-09,ACTIVE
+108,Ananya Das,ananya.das@example.com,Kolkata,West Bengal,2025-04-17,ACTIVE
+109,Rohit Patil,rohit.patil@example.com,Mumbai,Maharashtra,2025-05-01,INACTIVE
+110,Divya Rao,divya.rao@example.com,Visakhapatnam,Andhra Pradesh,2025-05-12,ACTIVE
