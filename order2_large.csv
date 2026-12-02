@@ -1,0 +1,301 @@
+order_id,customer_id,order_date,product,category,quantity,unit_price,discount_pct,payment_method,shipping_city,status,source_system
+ORD002001,CUST0058,2026-11-20,Headphones,Electronics,2,750,5,Credit Card,Pune,Delivered,Web
+ORD002002,CUST0065,2026-11-23,Laptop,Computing,3,1800,10,Debit Card,Mumbai,Shipped,Mobile App
+ORD002003,CUST0072,2026-11-26,Headphones,Accessories,4,12500,15,Net Banking,Delhi,Cancelled,Marketplace
+ORD002004,CUST0079,2026-11-29,Laptop,Electronics,5,2200,20,Wallet,Hyderabad,Pending,Web
+ORD002005,CUST0086,2026-12-02,Headphones,Computing,1,4500,0,UPI,Bengaluru,Confirmed,Mobile App
+ORD002006,CUST0093,2026-11-03,Laptop,Accessories,2,3200,5,Credit Card,Chennai,Delivered,Marketplace
+ORD002007,CUST0100,2026-11-06,Headphones,Electronics,3,6000,10,Debit Card,Pune,Shipped,Web
+ORD002008,CUST0107,2026-11-09,Laptop,Computing,4,8500,15,Net Banking,Mumbai,Cancelled,Mobile App
+ORD002009,CUST0114,2026-11-12,Headphones,Accessories,5,42000,20,Wallet,Delhi,Pending,Marketplace
+ORD002010,CUST0121,2026-11-15,Laptop,Electronics,1,499,0,UPI,Hyderabad,Confirmed,Web
+ORD002011,CUST0128,2026-11-18,Headphones,Computing,2,750,5,Credit Card,Bengaluru,Delivered,Mobile App
+ORD002012,CUST0135,2026-11-21,Laptop,Accessories,3,1800,10,Debit Card,Chennai,Shipped,Marketplace
+ORD002013,CUST0142,2026-11-24,Headphones,Electronics,4,12500,15,Net Banking,Pune,Cancelled,Web
+ORD002014,CUST0149,2026-11-27,Laptop,Computing,5,2200,20,Wallet,Mumbai,Pending,Mobile App
+ORD002015,CUST0006,2026-11-30,Headphones,Accessories,1,4500,0,UPI,Delhi,Confirmed,Marketplace
+ORD002016,CUST0013,2026-11-01,Laptop,Electronics,2,3200,5,Credit Card,Hyderabad,Delivered,Web
+ORD002017,CUST0020,2026-11-04,Headphones,Computing,3,6000,10,Debit Card,Bengaluru,Shipped,Mobile App
+ORD002018,CUST0027,2026-11-07,Laptop,Accessories,4,8500,15,Net Banking,Chennai,Cancelled,Marketplace
+ORD002019,CUST0034,2026-11-10,Headphones,Electronics,5,42000,20,Wallet,Pune,Pending,Web
+ORD002020,CUST0041,2026-11-13,Laptop,Computing,1,499,0,UPI,Mumbai,Confirmed,Mobile App
+ORD002021,CUST0048,2026-11-16,Headphones,Accessories,2,750,5,Credit Card,Delhi,Delivered,Marketplace
+ORD002022,CUST0055,2026-11-19,Laptop,Electronics,3,1800,10,Debit Card,Hyderabad,Shipped,Web
+ORD002023,CUST0062,2026-11-22,Headphones,Computing,4,12500,15,Net Banking,Bengaluru,Cancelled,Mobile App
+ORD002024,CUST0069,2026-11-25,Laptop,Accessories,5,2200,20,Wallet,Chennai,Pending,Marketplace
+ORD002025,CUST0076,2026-11-28,Headphones,Electronics,1,4500,0,UPI,Pune,Confirmed,Web
+ORD002026,CUST0083,2026-12-01,Laptop,Computing,2,3200,5,Credit Card,Mumbai,Delivered,Mobile App
+ORD002027,CUST0090,2026-11-02,Headphones,Accessories,3,6000,10,Debit Card,Delhi,Shipped,Marketplace
+ORD002028,CUST0097,2026-11-05,Laptop,Electronics,4,8500,15,Net Banking,Hyderabad,Cancelled,Web
+ORD002029,CUST0104,2026-11-08,Headphones,Computing,5,42000,20,Wallet,Bengaluru,Pending,Mobile App
+ORD002030,CUST0111,2026-11-11,Laptop,Accessories,1,499,0,UPI,Chennai,Confirmed,Marketplace
+ORD002031,CUST0118,2026-11-14,Headphones,Electronics,2,750,5,Credit Card,Pune,Delivered,Web
+ORD002032,CUST0125,2026-11-17,Laptop,Computing,3,1800,10,Debit Card,Mumbai,Shipped,Mobile App
+ORD002033,CUST0132,2026-11-20,Headphones,Accessories,4,12500,15,Net Banking,Delhi,Cancelled,Marketplace
+ORD002034,CUST0139,2026-11-23,Laptop,Electronics,5,2200,20,Wallet,Hyderabad,Pending,Web
+ORD002035,CUST0146,2026-11-26,Headphones,Computing,1,4500,0,UPI,Bengaluru,Confirmed,Mobile App
+ORD002036,CUST0003,2026-11-29,Laptop,Accessories,2,3200,5,Credit Card,Chennai,Delivered,Marketplace
+ORD002037,CUST0010,2026-12-02,Headphones,Electronics,3,6000,10,Debit Card,Pune,Shipped,Web
+ORD002038,CUST0017,2026-11-03,Laptop,Computing,4,8500,15,Net Banking,Mumbai,Cancelled,Mobile App
+ORD002039,CUST0024,2026-11-06,Headphones,Accessories,5,42000,20,Wallet,Delhi,Pending,Marketplace
+ORD002040,CUST0031,2026-11-09,Laptop,Electronics,1,499,0,UPI,Hyderabad,Confirmed,Web
+ORD002041,CUST0038,2026-11-12,Headphones,Computing,2,750,5,Credit Card,Bengaluru,Delivered,Mobile App
+ORD002042,CUST0045,2026-11-15,Laptop,Accessories,3,1800,10,Debit Card,Chennai,Shipped,Marketplace
+ORD002043,CUST0052,2026-11-18,Headphones,Electronics,4,12500,15,Net Banking,Pune,Cancelled,Web
+ORD002044,CUST0059,2026-11-21,Laptop,Computing,5,2200,20,Wallet,Mumbai,Pending,Mobile App
+ORD002045,CUST0066,2026-11-24,Headphones,Accessories,1,4500,0,UPI,Delhi,Confirmed,Marketplace
+ORD002046,CUST0073,2026-11-27,Laptop,Electronics,2,3200,5,Credit Card,Hyderabad,Delivered,Web
+ORD002047,CUST0080,2026-11-30,Headphones,Computing,3,6000,10,Debit Card,Bengaluru,Shipped,Mobile App
+ORD002048,CUST0087,2026-11-01,Laptop,Accessories,4,8500,15,Net Banking,Chennai,Cancelled,Marketplace
+ORD002049,CUST0094,2026-11-04,Headphones,Electronics,5,42000,20,Wallet,Pune,Pending,Web
+ORD002050,CUST0101,2026-11-07,Laptop,Computing,1,499,0,UPI,Mumbai,Confirmed,Mobile App
+ORD002051,CUST0108,2026-11-10,Headphones,Accessories,2,750,5,Credit Card,Delhi,Delivered,Marketplace
+ORD002052,CUST0115,2026-11-13,Laptop,Electronics,3,1800,10,Debit Card,Hyderabad,Shipped,Web
+ORD002053,CUST0122,2026-11-16,Headphones,Computing,4,12500,15,Net Banking,Bengaluru,Cancelled,Mobile App
+ORD002054,CUST0129,2026-11-19,Laptop,Accessories,5,2200,20,Wallet,Chennai,Pending,Marketplace
+ORD002055,CUST0136,2026-11-22,Headphones,Electronics,1,4500,0,UPI,Pune,Confirmed,Web
+ORD002056,CUST0143,2026-11-25,Laptop,Computing,2,3200,5,Credit Card,Mumbai,Delivered,Mobile App
+ORD002057,CUST0150,2026-11-28,Headphones,Accessories,3,6000,10,Debit Card,Delhi,Shipped,Marketplace
+ORD002058,CUST0007,2026-12-01,Laptop,Electronics,4,8500,15,Net Banking,Hyderabad,Cancelled,Web
+ORD002059,CUST0014,2026-11-02,Headphones,Computing,5,42000,20,Wallet,Bengaluru,Pending,Mobile App
+ORD002060,CUST0021,2026-11-05,Laptop,Accessories,1,499,0,UPI,Chennai,Confirmed,Marketplace
+ORD002061,CUST0028,2026-11-08,Headphones,Electronics,2,750,5,Credit Card,Pune,Delivered,Web
+ORD002062,CUST0035,2026-11-11,Laptop,Computing,3,1800,10,Debit Card,Mumbai,Shipped,Mobile App
+ORD002063,CUST0042,2026-11-14,Headphones,Accessories,4,12500,15,Net Banking,Delhi,Cancelled,Marketplace
+ORD002064,CUST0049,2026-11-17,Laptop,Electronics,5,2200,20,Wallet,Hyderabad,Pending,Web
+ORD002065,CUST0056,2026-11-20,Headphones,Computing,1,4500,0,UPI,Bengaluru,Confirmed,Mobile App
+ORD002066,CUST0063,2026-11-23,Laptop,Accessories,2,3200,5,Credit Card,Chennai,Delivered,Marketplace
+ORD002067,CUST0070,2026-11-26,Headphones,Electronics,3,6000,10,Debit Card,Pune,Shipped,Web
+ORD002068,CUST0077,2026-11-29,Laptop,Computing,4,8500,15,Net Banking,Mumbai,Cancelled,Mobile App
+ORD002069,CUST0084,2026-12-02,Headphones,Accessories,5,42000,20,Wallet,Delhi,Pending,Marketplace
+ORD002070,CUST0091,2026-11-03,Laptop,Electronics,1,499,0,UPI,Hyderabad,Confirmed,Web
+ORD002071,CUST0098,2026-11-06,Headphones,Computing,2,750,5,Credit Card,Bengaluru,Delivered,Mobile App
+ORD002072,CUST0105,2026-11-09,Laptop,Accessories,3,1800,10,Debit Card,Chennai,Shipped,Marketplace
+ORD002073,CUST0112,2026-11-12,Headphones,Electronics,4,12500,15,Net Banking,Pune,Cancelled,Web
+ORD002074,CUST0119,2026-11-15,Laptop,Computing,5,2200,20,Wallet,Mumbai,Pending,Mobile App
+ORD002075,CUST0126,2026-11-18,Headphones,Accessories,1,4500,0,UPI,Delhi,Confirmed,Marketplace
+ORD002076,CUST0133,2026-11-21,Laptop,Electronics,2,3200,5,Credit Card,Hyderabad,Delivered,Web
+ORD002077,CUST0140,2026-11-24,Headphones,Computing,3,6000,10,Debit Card,Bengaluru,Shipped,Mobile App
+ORD002078,CUST0147,2026-11-27,Laptop,Accessories,4,8500,15,Net Banking,Chennai,Cancelled,Marketplace
+ORD002079,CUST0004,2026-11-30,Headphones,Electronics,5,42000,20,Wallet,Pune,Pending,Web
+ORD002080,CUST0011,2026-11-01,Laptop,Computing,1,499,0,UPI,Mumbai,Confirmed,Mobile App
+ORD002081,CUST0018,2026-11-04,Headphones,Accessories,2,750,5,Credit Card,Delhi,Delivered,Marketplace
+ORD002082,CUST0025,2026-11-07,Laptop,Electronics,3,1800,10,Debit Card,Hyderabad,Shipped,Web
+ORD002083,CUST0032,2026-11-10,Headphones,Computing,4,12500,15,Net Banking,Bengaluru,Cancelled,Mobile App
+ORD002084,CUST0039,2026-11-13,Laptop,Accessories,5,2200,20,Wallet,Chennai,Pending,Marketplace
+ORD002085,CUST0046,2026-11-16,Headphones,Electronics,1,4500,0,UPI,Pune,Confirmed,Web
+ORD002086,CUST0053,2026-11-19,Laptop,Computing,2,3200,5,Credit Card,Mumbai,Delivered,Mobile App
+ORD002087,CUST0060,2026-11-22,Headphones,Accessories,3,6000,10,Debit Card,Delhi,Shipped,Marketplace
+ORD002088,CUST0067,2026-11-25,Laptop,Electronics,4,8500,15,Net Banking,Hyderabad,Cancelled,Web
+ORD002089,CUST0074,2026-11-28,Headphones,Computing,5,42000,20,Wallet,Bengaluru,Pending,Mobile App
+ORD002090,CUST0081,2026-12-01,Laptop,Accessories,1,499,0,UPI,Chennai,Confirmed,Marketplace
+ORD002091,CUST0088,2026-11-02,Headphones,Electronics,2,750,5,Credit Card,Pune,Delivered,Web
+ORD002092,CUST0095,2026-11-05,Laptop,Computing,3,1800,10,Debit Card,Mumbai,Shipped,Mobile App
+ORD002093,CUST0102,2026-11-08,Headphones,Accessories,4,12500,15,Net Banking,Delhi,Cancelled,Marketplace
+ORD002094,CUST0109,2026-11-11,Laptop,Electronics,5,2200,20,Wallet,Hyderabad,Pending,Web
+ORD002095,CUST0116,2026-11-14,Headphones,Computing,1,4500,0,UPI,Bengaluru,Confirmed,Mobile App
+ORD002096,CUST0123,2026-11-17,Laptop,Accessories,2,3200,5,Credit Card,Chennai,Delivered,Marketplace
+ORD002097,CUST0130,2026-11-20,Headphones,Electronics,3,6000,10,Debit Card,Pune,Shipped,Web
+ORD002098,CUST0137,2026-11-23,Laptop,Computing,4,8500,15,Net Banking,Mumbai,Cancelled,Mobile App
+ORD002099,CUST0144,2026-11-26,Headphones,Accessories,5,42000,20,Wallet,Delhi,Pending,Marketplace
+ORD002100,CUST0001,2026-11-29,Laptop,Electronics,1,499,0,UPI,Hyderabad,Confirmed,Web
+ORD002101,CUST0008,2026-12-02,Headphones,Computing,2,750,5,Credit Card,Bengaluru,Delivered,Mobile App
+ORD002102,CUST0015,2026-11-03,Laptop,Accessories,3,1800,10,Debit Card,Chennai,Shipped,Marketplace
+ORD002103,CUST0022,2026-11-06,Headphones,Electronics,4,12500,15,Net Banking,Pune,Cancelled,Web
+ORD002104,CUST0029,2026-11-09,Laptop,Computing,5,2200,20,Wallet,Mumbai,Pending,Mobile App
+ORD002105,CUST0036,2026-11-12,Headphones,Accessories,1,4500,0,UPI,Delhi,Confirmed,Marketplace
+ORD002106,CUST0043,2026-11-15,Laptop,Electronics,2,3200,5,Credit Card,Hyderabad,Delivered,Web
+ORD002107,CUST0050,2026-11-18,Headphones,Computing,3,6000,10,Debit Card,Bengaluru,Shipped,Mobile App
+ORD002108,CUST0057,2026-11-21,Laptop,Accessories,4,8500,15,Net Banking,Chennai,Cancelled,Marketplace
+ORD002109,CUST0064,2026-11-24,Headphones,Electronics,5,42000,20,Wallet,Pune,Pending,Web
+ORD002110,CUST0071,2026-11-27,Laptop,Computing,1,499,0,UPI,Mumbai,Confirmed,Mobile App
+ORD002111,CUST0078,2026-11-30,Headphones,Accessories,2,750,5,Credit Card,Delhi,Delivered,Marketplace
+ORD002112,CUST0085,2026-11-01,Laptop,Electronics,3,1800,10,Debit Card,Hyderabad,Shipped,Web
+ORD002113,CUST0092,2026-11-04,Headphones,Computing,4,12500,15,Net Banking,Bengaluru,Cancelled,Mobile App
+ORD002114,CUST0099,2026-11-07,Laptop,Accessories,5,2200,20,Wallet,Chennai,Pending,Marketplace
+ORD002115,CUST0106,2026-11-10,Headphones,Electronics,1,4500,0,UPI,Pune,Confirmed,Web
+ORD002116,CUST0113,2026-11-13,Laptop,Computing,2,3200,5,Credit Card,Mumbai,Delivered,Mobile App
+ORD002117,CUST0120,2026-11-16,Headphones,Accessories,3,6000,10,Debit Card,Delhi,Shipped,Marketplace
+ORD002118,CUST0127,2026-11-19,Laptop,Electronics,4,8500,15,Net Banking,Hyderabad,Cancelled,Web
+ORD002119,CUST0134,2026-11-22,Headphones,Computing,5,42000,20,Wallet,Bengaluru,Pending,Mobile App
+ORD002120,CUST0141,2026-11-25,Laptop,Accessories,1,499,0,UPI,Chennai,Confirmed,Marketplace
+ORD002121,CUST0148,2026-11-28,Headphones,Electronics,2,750,5,Credit Card,Pune,Delivered,Web
+ORD002122,CUST0005,2026-12-01,Laptop,Computing,3,1800,10,Debit Card,Mumbai,Shipped,Mobile App
+ORD002123,CUST0012,2026-11-02,Headphones,Accessories,4,12500,15,Net Banking,Delhi,Cancelled,Marketplace
+ORD002124,CUST0019,2026-11-05,Laptop,Electronics,5,2200,20,Wallet,Hyderabad,Pending,Web
+ORD002125,CUST0026,2026-11-08,Headphones,Computing,1,4500,0,UPI,Bengaluru,Confirmed,Mobile App
+ORD002126,CUST0033,2026-11-11,Laptop,Accessories,2,3200,5,Credit Card,Chennai,Delivered,Marketplace
+ORD002127,CUST0040,2026-11-14,Headphones,Electronics,3,6000,10,Debit Card,Pune,Shipped,Web
+ORD002128,CUST0047,2026-11-17,Laptop,Computing,4,8500,15,Net Banking,Mumbai,Cancelled,Mobile App
+ORD002129,CUST0054,2026-11-20,Headphones,Accessories,5,42000,20,Wallet,Delhi,Pending,Marketplace
+ORD002130,CUST0061,2026-11-23,Laptop,Electronics,1,499,0,UPI,Hyderabad,Confirmed,Web
+ORD002131,CUST0068,2026-11-26,Headphones,Computing,2,750,5,Credit Card,Bengaluru,Delivered,Mobile App
+ORD002132,CUST0075,2026-11-29,Laptop,Accessories,3,1800,10,Debit Card,Chennai,Shipped,Marketplace
+ORD002133,CUST0082,2026-12-02,Headphones,Electronics,4,12500,15,Net Banking,Pune,Cancelled,Web
+ORD002134,CUST0089,2026-11-03,Laptop,Computing,5,2200,20,Wallet,Mumbai,Pending,Mobile App
+ORD002135,CUST0096,2026-11-06,Headphones,Accessories,1,4500,0,UPI,Delhi,Confirmed,Marketplace
+ORD002136,CUST0103,2026-11-09,Laptop,Electronics,2,3200,5,Credit Card,Hyderabad,Delivered,Web
+ORD002137,CUST0110,2026-11-12,Headphones,Computing,3,6000,10,Debit Card,Bengaluru,Shipped,Mobile App
+ORD002138,CUST0117,2026-11-15,Laptop,Accessories,4,8500,15,Net Banking,Chennai,Cancelled,Marketplace
+ORD002139,CUST0124,2026-11-18,Headphones,Electronics,5,42000,20,Wallet,Pune,Pending,Web
+ORD002140,CUST0131,2026-11-21,Laptop,Computing,1,499,0,UPI,Mumbai,Confirmed,Mobile App
+ORD002141,CUST0138,2026-11-24,Headphones,Accessories,2,750,5,Credit Card,Delhi,Delivered,Marketplace
+ORD002142,CUST0145,2026-11-27,Laptop,Electronics,3,1800,10,Debit Card,Hyderabad,Shipped,Web
+ORD002143,CUST0002,2026-11-30,Headphones,Computing,4,12500,15,Net Banking,Bengaluru,Cancelled,Mobile App
+ORD002144,CUST0009,2026-11-01,Laptop,Accessories,5,2200,20,Wallet,Chennai,Pending,Marketplace
+ORD002145,CUST0016,2026-11-04,Headphones,Electronics,1,4500,0,UPI,Pune,Confirmed,Web
+ORD002146,CUST0023,2026-11-07,Laptop,Computing,2,3200,5,Credit Card,Mumbai,Delivered,Mobile App
+ORD002147,CUST0030,2026-11-10,Headphones,Accessories,3,6000,10,Debit Card,Delhi,Shipped,Marketplace
+ORD002148,CUST0037,2026-11-13,Laptop,Electronics,4,8500,15,Net Banking,Hyderabad,Cancelled,Web
+ORD002149,CUST0044,2026-11-16,Headphones,Computing,5,42000,20,Wallet,Bengaluru,Pending,Mobile App
+ORD002150,CUST0051,2026-11-19,Laptop,Accessories,1,499,0,UPI,Chennai,Confirmed,Marketplace
+ORD002151,CUST0058,2026-11-22,Headphones,Electronics,2,750,5,Credit Card,Pune,Delivered,Web
+ORD002152,CUST0065,2026-11-25,Laptop,Computing,3,1800,10,Debit Card,Mumbai,Shipped,Mobile App
+ORD002153,CUST0072,2026-11-28,Headphones,Accessories,4,12500,15,Net Banking,Delhi,Cancelled,Marketplace
+ORD002154,CUST0079,2026-12-01,Laptop,Electronics,5,2200,20,Wallet,Hyderabad,Pending,Web
+ORD002155,CUST0086,2026-11-02,Headphones,Computing,1,4500,0,UPI,Bengaluru,Confirmed,Mobile App
+ORD002156,CUST0093,2026-11-05,Laptop,Accessories,2,3200,5,Credit Card,Chennai,Delivered,Marketplace
+ORD002157,CUST0100,2026-11-08,Headphones,Electronics,3,6000,10,Debit Card,Pune,Shipped,Web
+ORD002158,CUST0107,2026-11-11,Laptop,Computing,4,8500,15,Net Banking,Mumbai,Cancelled,Mobile App
+ORD002159,CUST0114,2026-11-14,Headphones,Accessories,5,42000,20,Wallet,Delhi,Pending,Marketplace
+ORD002160,CUST0121,2026-11-17,Laptop,Electronics,1,499,0,UPI,Hyderabad,Confirmed,Web
+ORD002161,CUST0128,2026-11-20,Headphones,Computing,2,750,5,Credit Card,Bengaluru,Delivered,Mobile App
+ORD002162,CUST0135,2026-11-23,Laptop,Accessories,3,1800,10,Debit Card,Chennai,Shipped,Marketplace
+ORD002163,CUST0142,2026-11-26,Headphones,Electronics,4,12500,15,Net Banking,Pune,Cancelled,Web
+ORD002164,CUST0149,2026-11-29,Laptop,Computing,5,2200,20,Wallet,Mumbai,Pending,Mobile App
+ORD002165,CUST0006,2026-12-02,Headphones,Accessories,1,4500,0,UPI,Delhi,Confirmed,Marketplace
+ORD002166,CUST0013,2026-11-03,Laptop,Electronics,2,3200,5,Credit Card,Hyderabad,Delivered,Web
+ORD002167,CUST0020,2026-11-06,Headphones,Computing,3,6000,10,Debit Card,Bengaluru,Shipped,Mobile App
+ORD002168,CUST0027,2026-11-09,Laptop,Accessories,4,8500,15,Net Banking,Chennai,Cancelled,Marketplace
+ORD002169,CUST0034,2026-11-12,Headphones,Electronics,5,42000,20,Wallet,Pune,Pending,Web
+ORD002170,CUST0041,2026-11-15,Laptop,Computing,1,499,0,UPI,Mumbai,Confirmed,Mobile App
+ORD002171,CUST0048,2026-11-18,Headphones,Accessories,2,750,5,Credit Card,Delhi,Delivered,Marketplace
+ORD002172,CUST0055,2026-11-21,Laptop,Electronics,3,1800,10,Debit Card,Hyderabad,Shipped,Web
+ORD002173,CUST0062,2026-11-24,Headphones,Computing,4,12500,15,Net Banking,Bengaluru,Cancelled,Mobile App
+ORD002174,CUST0069,2026-11-27,Laptop,Accessories,5,2200,20,Wallet,Chennai,Pending,Marketplace
+ORD002175,CUST0076,2026-11-30,Headphones,Electronics,1,4500,0,UPI,Pune,Confirmed,Web
+ORD002176,CUST0083,2026-11-01,Laptop,Computing,2,3200,5,Credit Card,Mumbai,Delivered,Mobile App
+ORD002177,CUST0090,2026-11-04,Headphones,Accessories,3,6000,10,Debit Card,Delhi,Shipped,Marketplace
+ORD002178,CUST0097,2026-11-07,Laptop,Electronics,4,8500,15,Net Banking,Hyderabad,Cancelled,Web
+ORD002179,CUST0104,2026-11-10,Headphones,Computing,5,42000,20,Wallet,Bengaluru,Pending,Mobile App
+ORD002180,CUST0111,2026-11-13,Laptop,Accessories,1,499,0,UPI,Chennai,Confirmed,Marketplace
+ORD002181,CUST0118,2026-11-16,Headphones,Electronics,2,750,5,Credit Card,Pune,Delivered,Web
+ORD002182,CUST0125,2026-11-19,Laptop,Computing,3,1800,10,Debit Card,Mumbai,Shipped,Mobile App
+ORD002183,CUST0132,2026-11-22,Headphones,Accessories,4,12500,15,Net Banking,Delhi,Cancelled,Marketplace
+ORD002184,CUST0139,2026-11-25,Laptop,Electronics,5,2200,20,Wallet,Hyderabad,Pending,Web
+ORD002185,CUST0146,2026-11-28,Headphones,Computing,1,4500,0,UPI,Bengaluru,Confirmed,Mobile App
+ORD002186,CUST0003,2026-12-01,Laptop,Accessories,2,3200,5,Credit Card,Chennai,Delivered,Marketplace
+ORD002187,CUST0010,2026-11-02,Headphones,Electronics,3,6000,10,Debit Card,Pune,Shipped,Web
+ORD002188,CUST0017,2026-11-05,Laptop,Computing,4,8500,15,Net Banking,Mumbai,Cancelled,Mobile App
+ORD002189,CUST0024,2026-11-08,Headphones,Accessories,5,42000,20,Wallet,Delhi,Pending,Marketplace
+ORD002190,CUST0031,2026-11-11,Laptop,Electronics,1,499,0,UPI,Hyderabad,Confirmed,Web
+ORD002191,CUST0038,2026-11-14,Headphones,Computing,2,750,5,Credit Card,Bengaluru,Delivered,Mobile App
+ORD002192,CUST0045,2026-11-17,Laptop,Accessories,3,1800,10,Debit Card,Chennai,Shipped,Marketplace
+ORD002193,CUST0052,2026-11-20,Headphones,Electronics,4,12500,15,Net Banking,Pune,Cancelled,Web
+ORD002194,CUST0059,2026-11-23,Laptop,Computing,5,2200,20,Wallet,Mumbai,Pending,Mobile App
+ORD002195,CUST0066,2026-11-26,Headphones,Accessories,1,4500,0,UPI,Delhi,Confirmed,Marketplace
+ORD002196,CUST0073,2026-11-29,Laptop,Electronics,2,3200,5,Credit Card,Hyderabad,Delivered,Web
+ORD002197,CUST0080,2026-12-02,Headphones,Computing,3,6000,10,Debit Card,Bengaluru,Shipped,Mobile App
+ORD002198,CUST0087,2026-11-03,Laptop,Accessories,4,8500,15,Net Banking,Chennai,Cancelled,Marketplace
+ORD002199,CUST0094,2026-11-06,Headphones,Electronics,5,42000,20,Wallet,Pune,Pending,Web
+ORD002200,CUST0101,2026-11-09,Laptop,Computing,1,499,0,UPI,Mumbai,Confirmed,Mobile App
+ORD002201,CUST0108,2026-11-12,Headphones,Accessories,2,750,5,Credit Card,Delhi,Delivered,Marketplace
+ORD002202,CUST0115,2026-11-15,Laptop,Electronics,3,1800,10,Debit Card,Hyderabad,Shipped,Web
+ORD002203,CUST0122,2026-11-18,Headphones,Computing,4,12500,15,Net Banking,Bengaluru,Cancelled,Mobile App
+ORD002204,CUST0129,2026-11-21,Laptop,Accessories,5,2200,20,Wallet,Chennai,Pending,Marketplace
+ORD002205,CUST0136,2026-11-24,Headphones,Electronics,1,4500,0,UPI,Pune,Confirmed,Web
+ORD002206,CUST0143,2026-11-27,Laptop,Computing,2,3200,5,Credit Card,Mumbai,Delivered,Mobile App
+ORD002207,CUST0150,2026-11-30,Headphones,Accessories,3,6000,10,Debit Card,Delhi,Shipped,Marketplace
+ORD002208,CUST0007,2026-11-01,Laptop,Electronics,4,8500,15,Net Banking,Hyderabad,Cancelled,Web
+ORD002209,CUST0014,2026-11-04,Headphones,Computing,5,42000,20,Wallet,Bengaluru,Pending,Mobile App
+ORD002210,CUST0021,2026-11-07,Laptop,Accessories,1,499,0,UPI,Chennai,Confirmed,Marketplace
+ORD002211,CUST0028,2026-11-10,Headphones,Electronics,2,750,5,Credit Card,Pune,Delivered,Web
+ORD002212,CUST0035,2026-11-13,Laptop,Computing,3,1800,10,Debit Card,Mumbai,Shipped,Mobile App
+ORD002213,CUST0042,2026-11-16,Headphones,Accessories,4,12500,15,Net Banking,Delhi,Cancelled,Marketplace
+ORD002214,CUST0049,2026-11-19,Laptop,Electronics,5,2200,20,Wallet,Hyderabad,Pending,Web
+ORD002215,CUST0056,2026-11-22,Headphones,Computing,1,4500,0,UPI,Bengaluru,Confirmed,Mobile App
+ORD002216,CUST0063,2026-11-25,Laptop,Accessories,2,3200,5,Credit Card,Chennai,Delivered,Marketplace
+ORD002217,CUST0070,2026-11-28,Headphones,Electronics,3,6000,10,Debit Card,Pune,Shipped,Web
+ORD002218,CUST0077,2026-12-01,Laptop,Computing,4,8500,15,Net Banking,Mumbai,Cancelled,Mobile App
+ORD002219,CUST0084,2026-11-02,Headphones,Accessories,5,42000,20,Wallet,Delhi,Pending,Marketplace
+ORD002220,CUST0091,2026-11-05,Laptop,Electronics,1,499,0,UPI,Hyderabad,Confirmed,Web
+ORD002221,CUST0098,2026-11-08,Headphones,Computing,2,750,5,Credit Card,Bengaluru,Delivered,Mobile App
+ORD002222,CUST0105,2026-11-11,Laptop,Accessories,3,1800,10,Debit Card,Chennai,Shipped,Marketplace
+ORD002223,CUST0112,2026-11-14,Headphones,Electronics,4,12500,15,Net Banking,Pune,Cancelled,Web
+ORD002224,CUST0119,2026-11-17,Laptop,Computing,5,2200,20,Wallet,Mumbai,Pending,Mobile App
+ORD002225,CUST0126,2026-11-20,Headphones,Accessories,1,4500,0,UPI,Delhi,Confirmed,Marketplace
+ORD002226,CUST0133,2026-11-23,Laptop,Electronics,2,3200,5,Credit Card,Hyderabad,Delivered,Web
+ORD002227,CUST0140,2026-11-26,Headphones,Computing,3,6000,10,Debit Card,Bengaluru,Shipped,Mobile App
+ORD002228,CUST0147,2026-11-29,Laptop,Accessories,4,8500,15,Net Banking,Chennai,Cancelled,Marketplace
+ORD002229,CUST0004,2026-12-02,Headphones,Electronics,5,42000,20,Wallet,Pune,Pending,Web
+ORD002230,CUST0011,2026-11-03,Laptop,Computing,1,499,0,UPI,Mumbai,Confirmed,Mobile App
+ORD002231,CUST0018,2026-11-06,Headphones,Accessories,2,750,5,Credit Card,Delhi,Delivered,Marketplace
+ORD002232,CUST0025,2026-11-09,Laptop,Electronics,3,1800,10,Debit Card,Hyderabad,Shipped,Web
+ORD002233,CUST0032,2026-11-12,Headphones,Computing,4,12500,15,Net Banking,Bengaluru,Cancelled,Mobile App
+ORD002234,CUST0039,2026-11-15,Laptop,Accessories,5,2200,20,Wallet,Chennai,Pending,Marketplace
+ORD002235,CUST0046,2026-11-18,Headphones,Electronics,1,4500,0,UPI,Pune,Confirmed,Web
+ORD002236,CUST0053,2026-11-21,Laptop,Computing,2,3200,5,Credit Card,Mumbai,Delivered,Mobile App
+ORD002237,CUST0060,2026-11-24,Headphones,Accessories,3,6000,10,Debit Card,Delhi,Shipped,Marketplace
+ORD002238,CUST0067,2026-11-27,Laptop,Electronics,4,8500,15,Net Banking,Hyderabad,Cancelled,Web
+ORD002239,CUST0074,2026-11-30,Headphones,Computing,5,42000,20,Wallet,Bengaluru,Pending,Mobile App
+ORD002240,CUST0081,2026-11-01,Laptop,Accessories,1,499,0,UPI,Chennai,Confirmed,Marketplace
+ORD002241,CUST0088,2026-11-04,Headphones,Electronics,2,750,5,Credit Card,Pune,Delivered,Web
+ORD002242,CUST0095,2026-11-07,Laptop,Computing,3,1800,10,Debit Card,Mumbai,Shipped,Mobile App
+ORD002243,CUST0102,2026-11-10,Headphones,Accessories,4,12500,15,Net Banking,Delhi,Cancelled,Marketplace
+ORD002244,CUST0109,2026-11-13,Laptop,Electronics,5,2200,20,Wallet,Hyderabad,Pending,Web
+ORD002245,CUST0116,2026-11-16,Headphones,Computing,1,4500,0,UPI,Bengaluru,Confirmed,Mobile App
+ORD002246,CUST0123,2026-11-19,Laptop,Accessories,2,3200,5,Credit Card,Chennai,Delivered,Marketplace
+ORD002247,CUST0130,2026-11-22,Headphones,Electronics,3,6000,10,Debit Card,Pune,Shipped,Web
+ORD002248,CUST0137,2026-11-25,Laptop,Computing,4,8500,15,Net Banking,Mumbai,Cancelled,Mobile App
+ORD002249,CUST0144,2026-11-28,Headphones,Accessories,5,42000,20,Wallet,Delhi,Pending,Marketplace
+ORD002250,CUST0001,2026-12-01,Laptop,Electronics,1,499,0,UPI,Hyderabad,Confirmed,Web
+ORD002251,CUST0008,2026-11-02,Headphones,Computing,2,750,5,Credit Card,Bengaluru,Delivered,Mobile App
+ORD002252,CUST0015,2026-11-05,Laptop,Accessories,3,1800,10,Debit Card,Chennai,Shipped,Marketplace
+ORD002253,CUST0022,2026-11-08,Headphones,Electronics,4,12500,15,Net Banking,Pune,Cancelled,Web
+ORD002254,CUST0029,2026-11-11,Laptop,Computing,5,2200,20,Wallet,Mumbai,Pending,Mobile App
+ORD002255,CUST0036,2026-11-14,Headphones,Accessories,1,4500,0,UPI,Delhi,Confirmed,Marketplace
+ORD002256,CUST0043,2026-11-17,Laptop,Electronics,2,3200,5,Credit Card,Hyderabad,Delivered,Web
+ORD002257,CUST0050,2026-11-20,Headphones,Computing,3,6000,10,Debit Card,Bengaluru,Shipped,Mobile App
+ORD002258,CUST0057,2026-11-23,Laptop,Accessories,4,8500,15,Net Banking,Chennai,Cancelled,Marketplace
+ORD002259,CUST0064,2026-11-26,Headphones,Electronics,5,42000,20,Wallet,Pune,Pending,Web
+ORD002260,CUST0071,2026-11-29,Laptop,Computing,1,499,0,UPI,Mumbai,Confirmed,Mobile App
+ORD002261,CUST0078,2026-12-02,Headphones,Accessories,2,750,5,Credit Card,Delhi,Delivered,Marketplace
+ORD002262,CUST0085,2026-11-03,Laptop,Electronics,3,1800,10,Debit Card,Hyderabad,Shipped,Web
+ORD002263,CUST0092,2026-11-06,Headphones,Computing,4,12500,15,Net Banking,Bengaluru,Cancelled,Mobile App
+ORD002264,CUST0099,2026-11-09,Laptop,Accessories,5,2200,20,Wallet,Chennai,Pending,Marketplace
+ORD002265,CUST0106,2026-11-12,Headphones,Electronics,1,4500,0,UPI,Pune,Confirmed,Web
+ORD002266,CUST0113,2026-11-15,Laptop,Computing,2,3200,5,Credit Card,Mumbai,Delivered,Mobile App
+ORD002267,CUST0120,2026-11-18,Headphones,Accessories,3,6000,10,Debit Card,Delhi,Shipped,Marketplace
+ORD002268,CUST0127,2026-11-21,Laptop,Electronics,4,8500,15,Net Banking,Hyderabad,Cancelled,Web
+ORD002269,CUST0134,2026-11-24,Headphones,Computing,5,42000,20,Wallet,Bengaluru,Pending,Mobile App
+ORD002270,CUST0141,2026-11-27,Laptop,Accessories,1,499,0,UPI,Chennai,Confirmed,Marketplace
+ORD002271,CUST0148,2026-11-30,Headphones,Electronics,2,750,5,Credit Card,Pune,Delivered,Web
+ORD002272,CUST0005,2026-11-01,Laptop,Computing,3,1800,10,Debit Card,Mumbai,Shipped,Mobile App
+ORD002273,CUST0012,2026-11-04,Headphones,Accessories,4,12500,15,Net Banking,Delhi,Cancelled,Marketplace
+ORD002274,CUST0019,2026-11-07,Laptop,Electronics,5,2200,20,Wallet,Hyderabad,Pending,Web
+ORD002275,CUST0026,2026-11-10,Headphones,Computing,1,4500,0,UPI,Bengaluru,Confirmed,Mobile App
+ORD002276,CUST0033,2026-11-13,Laptop,Accessories,2,3200,5,Credit Card,Chennai,Delivered,Marketplace
+ORD002277,CUST0040,2026-11-16,Headphones,Electronics,3,6000,10,Debit Card,Pune,Shipped,Web
+ORD002278,CUST0047,2026-11-19,Laptop,Computing,4,8500,15,Net Banking,Mumbai,Cancelled,Mobile App
+ORD002279,CUST0054,2026-11-22,Headphones,Accessories,5,42000,20,Wallet,Delhi,Pending,Marketplace
+ORD002280,CUST0061,2026-11-25,Laptop,Electronics,1,499,0,UPI,Hyderabad,Confirmed,Web
+ORD002281,CUST0068,2026-11-28,Headphones,Computing,2,750,5,Credit Card,Bengaluru,Delivered,Mobile App
+ORD002282,CUST0075,2026-12-01,Laptop,Accessories,3,1800,10,Debit Card,Chennai,Shipped,Marketplace
+ORD002283,CUST0082,2026-11-02,Headphones,Electronics,4,12500,15,Net Banking,Pune,Cancelled,Web
+ORD002284,CUST0089,2026-11-05,Laptop,Computing,5,2200,20,Wallet,Mumbai,Pending,Mobile App
+ORD002285,CUST0096,2026-11-08,Headphones,Accessories,1,4500,0,UPI,Delhi,Confirmed,Marketplace
+ORD002286,CUST0103,2026-11-11,Laptop,Electronics,2,3200,5,Credit Card,Hyderabad,Delivered,Web
+ORD002287,CUST0110,2026-11-14,Headphones,Computing,3,6000,10,Debit Card,Bengaluru,Shipped,Mobile App
+ORD002288,CUST0117,2026-11-17,Laptop,Accessories,4,8500,15,Net Banking,Chennai,Cancelled,Marketplace
+ORD002289,CUST0124,2026-11-20,Headphones,Electronics,5,42000,20,Wallet,Pune,Pending,Web
+ORD002290,CUST0131,2026-11-23,Laptop,Computing,1,499,0,UPI,Mumbai,Confirmed,Mobile App
+ORD002291,CUST0138,2026-11-26,Headphones,Accessories,2,750,5,Credit Card,Delhi,Delivered,Marketplace
+ORD002292,CUST0145,2026-11-29,Laptop,Electronics,3,1800,10,Debit Card,Hyderabad,Shipped,Web
+ORD002293,CUST0002,2026-12-02,Headphones,Computing,4,12500,15,Net Banking,Bengaluru,Cancelled,Mobile App
+ORD002294,CUST0009,2026-11-03,Laptop,Accessories,5,2200,20,Wallet,Chennai,Pending,Marketplace
+ORD002295,CUST0016,2026-11-06,Headphones,Electronics,1,4500,0,UPI,Pune,Confirmed,Web
+ORD002296,CUST0023,2026-11-09,Laptop,Computing,2,3200,5,Credit Card,Mumbai,Delivered,Mobile App
+ORD002297,CUST0030,2026-11-12,Headphones,Accessories,3,6000,10,Debit Card,Delhi,Shipped,Marketplace
+ORD002298,CUST0037,2026-11-15,Laptop,Electronics,4,8500,15,Net Banking,Hyderabad,Cancelled,Web
+ORD002299,CUST0044,2026-11-18,Headphones,Computing,5,42000,20,Wallet,Bengaluru,Pending,Mobile App
+ORD002300,CUST0051,2026-11-21,Laptop,Accessories,1,499,0,UPI,Chennai,Confirmed,Marketplace
