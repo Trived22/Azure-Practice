@@ -1,0 +1,24 @@
+{
+	"name": "trigger1",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "CpofStoragetrigger",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "BlobEventsTrigger",
+		"typeProperties": {
+			"blobPathBeginsWith": "/source/blobs/csvfiles/orders.csv",
+			"ignoreEmptyBlobs": true,
+			"scope": "/subscriptions/11757c61-f6a2-4303-aaf0-775e9c29b1c5/resourceGroups/RG-ADF-Prac/providers/Microsoft.Storage/storageAccounts/storageadftrived",
+			"events": [
+				"Microsoft.Storage.BlobCreated"
+			]
+		}
+	}
+}

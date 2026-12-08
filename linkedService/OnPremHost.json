@@ -1,0 +1,17 @@
+{
+	"name": "OnPremHost",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "FileServer",
+		"typeProperties": {
+			"host": "C:\\Trived_ADF_test",
+			"userId": "desktop-rd86ns8\\lenovo",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIyYmQ5Njc2OC1iZjZlLTRkMDYtYjhkZi0wYWQxN2RmNGFmZjUiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "Selfhost",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

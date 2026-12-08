@@ -1,0 +1,16 @@
+{
+	"name": "adf-trived-prac",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "eb1ec522-1f29-4220-9d25-992060bdce66",
+		"tenantId": "cdc38dfb-06cd-4066-a9ec-b99aa6c05a10"
+	}
+}

@@ -1,0 +1,73 @@
+{
+	"name": "Transformation",
+	"properties": {
+		"type": "MappingDataFlow",
+		"typeProperties": {
+			"sources": [
+				{
+					"dataset": {
+						"referenceName": "cvs_source",
+						"type": "DatasetReference"
+					},
+					"name": "Orderfile"
+				}
+			],
+			"sinks": [
+				{
+					"dataset": {
+						"referenceName": "Reports",
+						"type": "DatasetReference"
+					},
+					"name": "Destination"
+				}
+			],
+			"transformations": [
+				{
+					"name": "selectcolumns",
+					"description": "Selecting the columns for Transformation"
+				},
+				{
+					"name": "removeCancelledorders"
+				},
+				{
+					"name": "Paymentmethod"
+				},
+				{
+					"name": "monthoforders"
+				},
+				{
+					"name": "Sumoforders"
+				}
+			],
+			"scriptLines": [
+				"source(output(",
+				"          order_id as short,",
+				"          customer_id as short,",
+				"          order_date as date,",
+				"          order_status as string,",
+				"          payment_method as string,",
+				"          order_total as double",
+				"     ),",
+				"     allowSchemaDrift: true,",
+				"     validateSchema: false,",
+				"     ignoreNoFilesFound: false) ~> Orderfile",
+				"Orderfile select(skipDuplicateMapInputs: true,",
+				"     skipDuplicateMapOutputs: true) ~> selectcolumns",
+				"selectcolumns filter(order_status != 'CANCELLED') ~> removeCancelledorders",
+				"removeCancelledorders split(payment_method== 'UPI',",
+				"     payment_method=='CARD',",
+				"     disjoint: false) ~> Paymentmethod@(Upipayment, Cardpayment, Otherpayments)",
+				"Paymentmethod@Upipayment derive(order_month = month(order_date)) ~> monthoforders",
+				"Paymentmethod@Otherpayments aggregate(groupBy(customer_id),",
+				"     order_total = sum(order_total)) ~> Sumoforders",
+				"monthoforders sink(allowSchemaDrift: true,",
+				"     validateSchema: false,",
+				"     umask: 0022,",
+				"     preCommands: [],",
+				"     postCommands: [],",
+				"     skipDuplicateMapInputs: true,",
+				"     skipDuplicateMapOutputs: true) ~> Destination"
+			]
+		}
+	}
+}

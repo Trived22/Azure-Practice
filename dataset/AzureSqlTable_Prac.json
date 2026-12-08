@@ -1,0 +1,13 @@
+{
+	"name": "AzureSqlTable_Prac",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabase_Prac",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

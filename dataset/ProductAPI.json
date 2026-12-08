@@ -1,0 +1,16 @@
+{
+	"name": "ProductAPI",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ProductAPI",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "RestResource",
+		"typeProperties": {
+			"relativeUrl": "?skip={skip}"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

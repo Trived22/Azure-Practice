@@ -1,0 +1,82 @@
+{
+	"name": "Transfrom",
+	"properties": {
+		"type": "MappingDataFlow",
+		"typeProperties": {
+			"sources": [
+				{
+					"dataset": {
+						"referenceName": "TransPath",
+						"type": "DatasetReference"
+					},
+					"name": "Orderfiles"
+				}
+			],
+			"sinks": [
+				{
+					"dataset": {
+						"referenceName": "DelimitedText3",
+						"type": "DatasetReference"
+					},
+					"name": "Transformeeddata"
+				}
+			],
+			"transformations": [
+				{
+					"name": "RequriedColumns"
+				},
+				{
+					"name": "Categories"
+				},
+				{
+					"name": "Hydorders"
+				}
+			],
+			"scriptLines": [
+				"source(output(",
+				"          order_id as string,",
+				"          customer_id as string,",
+				"          order_date as string,",
+				"          product as string,",
+				"          category as string,",
+				"          quantity as string,",
+				"          unit_price as string,",
+				"          discount_pct as string,",
+				"          payment_method as string,",
+				"          shipping_city as string,",
+				"          status as string,",
+				"          source_system as string",
+				"     ),",
+				"     allowSchemaDrift: true,",
+				"     validateSchema: false,",
+				"     ignoreNoFilesFound: false) ~> Orderfiles",
+				"Orderfiles select(mapColumn(",
+				"          order_id,",
+				"          customer_id,",
+				"          order_date,",
+				"          product,",
+				"          category,",
+				"          quantity,",
+				"          unit_price,",
+				"          payment_method,",
+				"          shipping_city,",
+				"          status,",
+				"          source_system",
+				"     ),",
+				"     skipDuplicateMapInputs: true,",
+				"     skipDuplicateMapOutputs: true) ~> RequriedColumns",
+				"RequriedColumns split(category== 'Electronics',",
+				"     category=='Computing',",
+				"     disjoint: false) ~> Categories@(Electronics, Computing, Accesories)",
+				"Categories@Electronics filter(shipping_city== 'Hyderabad') ~> Hydorders",
+				"Hydorders sink(allowSchemaDrift: true,",
+				"     validateSchema: false,",
+				"     umask: 0022,",
+				"     preCommands: [],",
+				"     postCommands: [],",
+				"     skipDuplicateMapInputs: true,",
+				"     skipDuplicateMapOutputs: true) ~> Transformeeddata"
+			]
+		}
+	}
+}

@@ -1,0 +1,70 @@
+{
+	"name": "APIMovemnent",
+	"properties": {
+		"activities": [
+			{
+				"name": "MovedatafromAPItoFolder",
+				"type": "Copy",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"source": {
+						"type": "RestSource",
+						"httpRequestTimeout": "00:01:40",
+						"requestInterval": "00.00:00:00.010",
+						"requestMethod": "GET",
+						"paginationRules": {
+							"QueryParameters.skip": {
+								"value": "RANGE:0:@{pipeline().parameters.P_TotalCount}:@{pipeline().parameters.P_loppername}",
+								"type": "Expression"
+							}
+						}
+					},
+					"sink": {
+						"type": "JsonSink",
+						"storeSettings": {
+							"type": "AzureBlobFSWriteSettings"
+						},
+						"formatSettings": {
+							"type": "JsonWriteSettings"
+						}
+					},
+					"enableStaging": false
+				},
+				"inputs": [
+					{
+						"referenceName": "ProductAPI",
+						"type": "DatasetReference"
+					}
+				],
+				"outputs": [
+					{
+						"referenceName": "Product",
+						"type": "DatasetReference"
+					}
+				]
+			}
+		],
+		"parameters": {
+			"P_loppername": {
+				"type": "String"
+			},
+			"P_loppercount": {
+				"type": "Int"
+			},
+			"P_TotalCount": {
+				"type": "Int"
+			}
+		},
+		"annotations": [],
+		"lastPublishTime": "2026-12-05T12:37:44Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}
